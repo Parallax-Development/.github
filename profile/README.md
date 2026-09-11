@@ -6,10 +6,10 @@
 
 **If it doesn't exist, we build it. If it already exists, we improve it.**
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.19%2B-000000?style=for-the-badge\&logo=minecraft\&logoColor=white)](https://www.minecraft.net/)
-[![Java](https://img.shields.io/badge/Java-21%2B-000000?style=for-the-badge\&logo=openjdk\&logoColor=white)](https://www.oracle.com/java/)
-[![Paper](https://img.shields.io/badge/Paper-API-000000?style=for-the-badge)](https://papermc.io/)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-000000?style=for-the-badge\&logo=github)](https://github.com/Cypherlink-Studios)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.19%2B-247ee3?style=for-the-badge\&logo=minecraft\&logoColor=white)](https://www.minecraft.net/)
+[![Java](https://img.shields.io/badge/Java-21%2B-247ee3?style=for-the-badge\&logo=openjdk\&logoColor=white)](https://www.oracle.com/java/)
+[![Paper](https://img.shields.io/badge/Paper-API-247ee3?style=for-the-badge)](https://papermc.io/)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-247ee3?style=for-the-badge\&logo=github)](https://github.com/Cypherlink-Studios)
 
 </div>
 
