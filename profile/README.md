@@ -1,6 +1,6 @@
 <div align="center">
 
-# Parallax Development
+# Cypherlink Studios
 
 ### Innovative software for the Minecraft ecosystem.
 
@@ -9,7 +9,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.19%2B-000000?style=for-the-badge\&logo=minecraft\&logoColor=white)](https://www.minecraft.net/)
 [![Java](https://img.shields.io/badge/Java-21%2B-000000?style=for-the-badge\&logo=openjdk\&logoColor=white)](https://www.oracle.com/java/)
 [![Paper](https://img.shields.io/badge/Paper-API-000000?style=for-the-badge)](https://papermc.io/)
-[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-000000?style=for-the-badge\&logo=github)](https://github.com/Parallax-Development)
+[![Open Source](https://img.shields.io/badge/Open%20Source-Yes-000000?style=for-the-badge\&logo=github)](https://github.com/Cypherlink-Studios)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## About
 
-**Parallax Development** is an independent development organization focused on creating innovative and unconventional software for the Minecraft ecosystem.
+**Cypherlink Studios** is an independent development organization focused on creating innovative and unconventional software for the Minecraft ecosystem.
 
 We look for problems that are underserved, overlooked, or simply haven't been solved well enough — and turn them into practical, performant, and maintainable solutions.
 
@@ -25,7 +25,7 @@ Minecraft is our canvas.
 
 Our current focus is **Minecraft plugins and developer tooling**, primarily built with Java and designed for modern Paper and Spigot servers.
 
-We are building toward a small-to-medium-sized development team while keeping the same principle that started Parallax Development:
+We are building toward a small-to-medium-sized development team while keeping the same principle that started Cypherlink Studios:
 
 > **Solve interesting problems. Build them properly.**
 
@@ -60,7 +60,7 @@ It is designed particularly for RPG, technology, and custom-survival environment
 **Status:** Stable
 **License:** MIT
 
-[View MultiBlockEngine →](https://github.com/Parallax-Development/MultiBlockEngine)
+[View MultiBlockEngine →](https://github.com/Cypherlink-Studios/MultiBlockEngine)
 
 ---
 
@@ -75,7 +75,7 @@ It solves a highly specific server-management problem without introducing unnece
 **Status:** Stable
 **License:** MIT
 
-[View PlayerFurnaces →](https://github.com/Parallax-Development/PlayerFurnaces)
+[View PlayerFurnaces →](https://github.com/Cypherlink-Studios/PlayerFurnaces)
 
 ---
 
@@ -119,7 +119,7 @@ We treat developer experience as a first-class feature.
 
 ## Engineering Standards
 
-Parallax Development projects are designed with long-term maintainability in mind.
+Cypherlink Studios projects are designed with long-term maintainability in mind.
 
 Our development practices generally include:
 
@@ -137,7 +137,7 @@ Our development practices generally include:
 
 We strongly believe that supporting a Minecraft version should mean supporting it properly.
 
-Once a Parallax Development project supports a Minecraft version, we avoid intentionally dropping that version simply because a newer release exists.
+Once a Cypherlink Studios project supports a Minecraft version, we avoid intentionally dropping that version simply because a newer release exists.
 
 New Minecraft versions should expand compatibility — not arbitrarily erase it.
 
@@ -182,7 +182,7 @@ Compatibility and interoperability are considered part of the product rather tha
 
 ## Open Source
 
-Most Parallax Development projects are **open source**, with approximately 70% of our projects intended to remain publicly available.
+Most Cypherlink Studios projects are **open source**, with approximately 70% of our projects intended to remain publicly available.
 
 Our preferred open-source license is **MIT**, allowing developers and server owners to freely use, modify, and integrate our software.
 
@@ -194,7 +194,7 @@ Open source is not an afterthought for us — it is one of the ways we build tru
 
 ## Contributing
 
-Parallax Development is currently maintained by a small core team, but the organization is intended to remain open to external contributors.
+Cypherlink Studios is currently maintained by a small core team, but the organization is intended to remain open to external contributors.
 
 We welcome developers interested in:
 
@@ -216,7 +216,7 @@ Need help with one of our projects, found a problem, or simply want to talk abou
 
 Join our community:
 
-**[Join the Parallax Development Discord →](https://discord.gg/jDaRQvzGJH)**
+**[Join the Cypherlink Studios Discord →](https://discord.gg/jDaRQvzGJH)**
 
 For project-specific problems, GitHub Issues are also available where enabled.
 
@@ -236,7 +236,7 @@ LootEngine is planned as a **commercial product**.
 
 ### Beyond LootEngine
 
-Parallax Development will continue exploring underserved areas of the Minecraft ecosystem.
+Cypherlink Studios will continue exploring underserved areas of the Minecraft ecosystem.
 
 Some projects are intentionally kept undisclosed until they are ready to be announced.
 
@@ -252,7 +252,7 @@ We don't believe in announcing ideas merely to have a roadmap full of promises.
 
 **Founder · Lead Developer**
 
-DarkBladeDev is the founder and primary developer behind Parallax Development.
+DarkBladeDev is the founder and primary developer behind Cypherlink Studios.
 
 **Specialties:**
 
@@ -284,7 +284,7 @@ We prefer proven tools where they make sense, but we remain willing to adopt bet
 
 We believe software should be built responsibly.
 
-Parallax Development does not aim to create or promote:
+Cypherlink Studios does not aim to create or promote:
 
 * Deceptive software
 * Malicious software
@@ -300,9 +300,9 @@ We want our projects to be useful because they are **good**, not because users a
 
 ### Build something interesting.
 
-**Parallax Development**
+**Cypherlink Studios**
 
-[GitHub](https://github.com/Parallax-Development) · [Discord](https://discord.gg/jDaRQvzGJH)
+[GitHub](https://github.com/Cypherlink-Studios) · [Discord](https://discord.gg/jDaRQvzGJH)
 
 <br>
 
